@@ -60,3 +60,10 @@ Thumbs.db
 
 # Database files (if contains sensitive data)
 # *.sql
+# Bỏ qua các file Driver của trình duyệt (Tránh làm nặng Git và rác repo)
+*.exe
+chromedriver.exe
+msedgedriver.exe
+
+# Bỏ qua thư mục báo cáo tự động của TestNG (Vì mỗi lần chạy nó lại sinh ra mới)
+test-output/
